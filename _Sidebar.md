@@ -11,3 +11,5 @@
 * [Loading Analysis Parameters](https://github.com/djpbarry/Giani/wiki/Loading-a-Parameter-File)
 
 3. [Detecting Nuclei](https://github.com/djpbarry/Giani/wiki/Detecting-Nuclei)
+
+* [Estimating the Centres of Nuclei](https://github.com/djpbarry/Giani/wiki/Estimating-the-centres-of-nuclei)
