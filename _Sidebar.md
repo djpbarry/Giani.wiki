@@ -3,3 +3,5 @@
 * [Installation](https://github.com/djpbarry/Giani/wiki/Installation)
 * [Supported File Formats](https://github.com/djpbarry/Giani/wiki/Supported-File-Formats)
 * [Design Philosophy](https://github.com/djpbarry/Giani/wiki/Design-Philosophy)
+
+2. [Running GIANI](https://github.com/djpbarry/Giani/wiki/Running-GIANI)
