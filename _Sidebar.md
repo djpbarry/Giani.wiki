@@ -5,3 +5,5 @@
 * [Design Philosophy](https://github.com/djpbarry/Giani/wiki/Design-Philosophy)
 
 2. [Running GIANI](https://github.com/djpbarry/Giani/wiki/Running-GIANI)
+
+* [Selecting the Input Files](https://github.com/djpbarry/Giani/wiki/Selecting-the-Input-Files)
