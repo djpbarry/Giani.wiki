@@ -1,4 +1,4 @@
-[Overview](https://github.com/djpbarry/Giani/wiki)
+1. [Overview](https://github.com/djpbarry/Giani/wiki)
 
 * [Installation](https://github.com/djpbarry/Giani/wiki/Installation)
 * [Supported File Formats](https://github.com/djpbarry/Giani/wiki/Supported-File-Formats)
