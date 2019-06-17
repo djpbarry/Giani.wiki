@@ -11,3 +11,5 @@ Once initialised, you should see the _Preview Series_ and _Preview Channel_ drop
 If you wish, you can at this point preview specific channels within the selected dataset:
 
 ![GIANI Select Input Preview Channel](images/GIANI_Select_Input_Preview_Channel.PNG)
+
+When you are happy with the preview data set you have selected, you can click next to proceed with the specification of analysis parameters.
