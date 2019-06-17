@@ -1,6 +1,6 @@
 This is probably the most complicated panel presented by GIANI, but it's not quite as complex as it might first appear, as not all of the parameter fields will be active at once.
 
-![GIANI Detect Nuclei Centres Panel](GIANI_Detect_Nuclei_Centres_Panel.PNG)
+![GIANI Detect Nuclei Centres Panel](images/GIANI_Detect_Nuclei_Centres_Panel.PNG)
 
 ## Nuclear Blob Detector
 
