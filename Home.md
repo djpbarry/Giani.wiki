@@ -21,4 +21,4 @@ directory.
 
 # Design Philosophy
 
-![GIANI Philosophy](https://www.hindustantimes.com/rf/image_size_960x540/HT/p2/2018/10/23/Pictures/amritsar-jathedar-amritsar-hindustan-october-october-harpreet_dae99798-d67c-11e8-9906-75af39aa85f1.jpg)
+![GIANI Philosophy](https://www.dropbox.com/s/qhweoizi55xe3f2/GIANIPhilosophy.PNG)
