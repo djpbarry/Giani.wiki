@@ -8,3 +8,4 @@
 
 * [Selecting the Input Files](https://github.com/djpbarry/Giani/wiki/Selecting-the-Input-Files)
 * [Selecting a Preview Data Set](https://github.com/djpbarry/Giani/wiki/Selecting-a-Preview-Data-Set)
+* [Loading Analysis Parameters](https://github.com/djpbarry/Giani/wiki/Loading-a-Parameter-File)
