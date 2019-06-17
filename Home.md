@@ -21,4 +21,4 @@ directory.
 
 # Design Philosophy
 
-![GIANI Philosophy](https://www.dropbox.com/s/gqtpha5ik4gkh3j/GIANIPhilosophy.jpg)
+![GIANI Philosophy](https://www.dropbox.com/s/qhweoizi55xe3f2/GIANIPhilosophy.PNG)
