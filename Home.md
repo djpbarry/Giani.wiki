@@ -18,3 +18,7 @@ The easiest way to get the latest version of GIANI is from within FIJI. Run the 
 
 Updating FIJI in this manner will ensure that you always have the latest available version of GIANI.
 directory.
+
+# Design Philosophy
+
+![GIANI Philosophy](https://www.dropbox.com/s/u38dlbtujxesd46/GIANIPhilosophy.PNG?dl=0)
