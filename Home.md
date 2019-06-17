@@ -1,3 +1,5 @@
+# Overview
+
 Giani is a FIJI plugin for the routine analysis of 3D cell biology image data. Implemented specifically with batch-processing in mind, GIANI is designed to:
 * Read data sets in any format recognised by [BioFormats](https://github.com/openmicroscopy/bioformats)
 * Identify centres of nuclei using either [TrackMate](https://github.com/fiji/TrackMate)'s blob detector, or simple grey-level thresholding
