@@ -22,3 +22,5 @@
 * [Complete Segmentation of Cells](https://github.com/djpbarry/Giani/wiki/Complete-Segmentation-of-Cells)
 
 5. [Making Measurements](https://github.com/djpbarry/Giani/wiki/Making-Measurements)
+
+* [Specifying Channels to Measure](https://github.com/djpbarry/Giani/wiki/Specifying-Channels-to-Measure)
