@@ -27,3 +27,5 @@
 * [Localising Spots](https://github.com/djpbarry/Giani/wiki/Localising-Spots)
 
 6. [Running the Complete Analysis](https://github.com/djpbarry/Giani/wiki/Running-the-Complete-Analysis)
+
+7. [GIANI Results Browser](https://github.com/djpbarry/Giani/wiki/GIANI-Results-Browser)
