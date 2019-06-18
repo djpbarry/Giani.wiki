@@ -24,3 +24,4 @@
 5. [Making Measurements](https://github.com/djpbarry/Giani/wiki/Making-Measurements)
 
 * [Specifying Channels to Measure](https://github.com/djpbarry/Giani/wiki/Specifying-Channels-to-Measure)
+* [Localising Spots](https://github.com/djpbarry/Giani/wiki/Localising-Spots)
