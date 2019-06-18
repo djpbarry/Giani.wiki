@@ -1,0 +1,1 @@
+The approach to cell segmentation is very similar to that used for segmenting nuclei, the only difference being that the nuclei segmented in the previous step are now used as seeds for segmenting cells:
