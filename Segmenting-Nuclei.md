@@ -16,6 +16,6 @@ Clicking _Preview_ will calculate and display the resultant segmentation:
 
 ![Nuclear Segmentation Preview](images/GIANI_Segment_Nuclei_Preview.PNG)
 
-If you wish, you can render the resultant segmentation using FIJI's in-built 3D viewer:
+If you wish, you can render the resultant segmentation using FIJI's in-built [3D viewer](https://imagej.net/3D_Viewer):
 
 ![Nuclear Segmentation 3D Preview](images/GIANI_Segment_Nuclei_Preview_3D.PNG)
