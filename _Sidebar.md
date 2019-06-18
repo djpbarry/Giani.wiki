@@ -25,3 +25,5 @@
 
 * [Specifying Channels to Measure](https://github.com/djpbarry/Giani/wiki/Specifying-Channels-to-Measure)
 * [Localising Spots](https://github.com/djpbarry/Giani/wiki/Localising-Spots)
+
+6. [Running the Complete Analysis](https://github.com/djpbarry/Giani/wiki/Running-the-Complete-Analysis)
