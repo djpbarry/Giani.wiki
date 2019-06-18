@@ -1,0 +1,1 @@
+![GIANI Measurement Panel Spot Localisation](images/GIANI_Measurement_Panel_Localise_Spots.PNG)
