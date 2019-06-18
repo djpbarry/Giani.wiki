@@ -22,4 +22,6 @@ The other two parameters are self-explanatory - specify approximate minimum and 
 
 Regardless of which approach you have opted for, you can preview the result by clicking the _Preview_ button at the bottom of the panel.
 
+![GIANI Detect Nuclei Centres Preview](images/GIANI_Detect_Nuclei_Centres_Preview.PNG)
+
 When satisfied with the detection, click _Next_ to proceed to filtering for full nuclear segmentation.
