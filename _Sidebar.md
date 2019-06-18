@@ -13,3 +13,4 @@
 3. [Detecting Nuclei](https://github.com/djpbarry/Giani/wiki/Detecting-Nuclei)
 
 * [Estimating the Centres of Nuclei](https://github.com/djpbarry/Giani/wiki/Estimating-the-centres-of-nuclei)
+* [Filtering Prior to Nuclear Segmentation](https://github.com/djpbarry/Giani/wiki/Filtering-Prior-to-Nuclear-Segmentation)
