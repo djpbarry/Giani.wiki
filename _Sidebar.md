@@ -20,3 +20,5 @@
 
 * [Filtering Prior to Cell Segmentation](https://github.com/djpbarry/Giani/wiki/Filtering-Prior-to-Cell-Segmentation)
 * [Complete Segmentation of Cells](https://github.com/djpbarry/Giani/wiki/Complete-Segmentation-of-Cells)
+
+5. [Making Measurements](https://github.com/djpbarry/Giani/wiki/Making-Measurements)
