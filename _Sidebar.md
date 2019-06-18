@@ -17,3 +17,5 @@
 * [Segmenting Nuclei](https://github.com/djpbarry/Giani/wiki/Segmenting-Nuclei)
 
 4. [Segmenting Cells](https://github.com/djpbarry/Giani/wiki/Segmenting-Cells)
+
+* [Filtering Prior to Cell Segmentation](https://github.com/djpbarry/Giani/wiki/Filtering-Prior-to-Cell-Segmentation)
