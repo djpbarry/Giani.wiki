@@ -1,1 +1,1 @@
-Can't find what you're looking for? Post a question on the [image.sc](https://forum.image.sc/) forum using the #GIANI hashtag.
+Can't find what you're looking for? Post a question on the [image.sc](https://forum.image.sc/) forum using the #giani hashtag.
