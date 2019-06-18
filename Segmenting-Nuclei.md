@@ -2,7 +2,7 @@
 
 This panel completes the nuclear segmentation by watershed on the filtered image from the previous step, using the nuclear centres identified previously as seed points. The _Threshold for Nuclear Segmentation_ determines the intensity threshold that will be used to segment all nuclei from background. The nuclei are segmented from each other using one of two methods:
 
-### Nuclear Volume Marker
+# Nuclear Volume Marker
 
 Dividing lines between nuclei are constructed based solely on distance from seed points. Each resulting boundary line is equidistant from the seed points in the nuclei that it bounds. This is implemented using [Thomas Boudier](https://github.com/mcib3d)'s [Watershed Segmentation](https://imagejdocu.tudor.lu/plugin/segmentation/3d_spots_segmentation/start#d_watershed).
 
