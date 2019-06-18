@@ -19,3 +19,4 @@
 4. [Segmenting Cells](https://github.com/djpbarry/Giani/wiki/Segmenting-Cells)
 
 * [Filtering Prior to Cell Segmentation](https://github.com/djpbarry/Giani/wiki/Filtering-Prior-to-Cell-Segmentation)
+* [Complete Segmentation of Cells](https://github.com/djpbarry/Giani/wiki/Complete-Segmentation-of-Cells)
