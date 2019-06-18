@@ -1,0 +1,13 @@
+![Nuclear Segmentation Panel](images/GIANI_Segment_Nuclei_Panel.PNG)
+
+This panel completes the nuclear segmentation by watershed on the filtered image from the previous step, using the nuclear centres identified previously as seed points. The _Threshold for Nuclear Segmentation_ determines the intensity threshold that will be used to segment all nuclei from background. The nuclei are segmented from each other using one of two methods:
+
+### Nuclear Volume Marker
+
+Dividing lines between nuclei are constructed based solely on distance from seed points. Each resulting boundary line is equidistant from the seed points in the nuclei that it bounds. This is implemented using [Thomas Boudier](https://github.com/mcib3d)'s [Watershed Segmentation](https://imagejdocu.tudor.lu/plugin/segmentation/3d_spots_segmentation/start#d_watershed).
+
+### Nuclear Membrane Marker
+
+The construction of dividing lines takes into consideration both the distance to the nearest seed points and the local intensity variations in the nuclear signal. In theory, the dividing lines constructed using this method should more closely align with sharp gradients between nuclei, if they exist. How much weighting is attributed to local intensity versus distance to seed points is tunable via the _Distance Weighting_ parameter - a larger value will result in segmentations that are more heavily based on distance to seed points alone. This method is implemented using [MorphoLibJ](https://github.com/ijpb/MorphoLibJ)'s [marker-controlled watershed](https://imagej.net/Marker-controlled_Watershed).
+
+![Nuclear Segmentation Preview](images/GIANI_Segment_Nuclei_Preview.PNG)
