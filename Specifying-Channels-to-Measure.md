@@ -1,0 +1,1 @@
+![GIANI Measurement Panel](images/GIANI_Measurement_Panel.PNG)
