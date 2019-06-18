@@ -4,6 +4,6 @@ You've reached the end of the wizard! You can now click _Run_ to have GIANI anal
 
 * Zip files containing the regions of interest (ROIs) denoting the nuclei, cells and cytoplasm for each of the datasets analysed. Any one of these can be loaded into the [3D Roi Manager](https://imagejdocu.tudor.lu/plugin/stacks/3d_roi_manager/start).
 * A CSV file containing all measurement data - this can be opened directly in Microsoft Excel, or easily imported into MATLAB, R, Prism, or any other data analysis software.
-* A properties.xml, containing all the parameters that were used for the analysis. This can be viewed in any text editor (I recommend the excellent Notepad++), or alternatively, can be [loaded directly into GIANI](https://github.com/djpbarry/Giani/wiki/Loading-a-Parameter-File) to repeat the same analysis on a different data set.
+* A properties.xml, containing all the parameters that were used for the analysis. This can be viewed in any text editor (I recommend the excellent [Notepad++](https://notepad-plus-plus.org/)), or alternatively, can be [loaded directly into GIANI](https://github.com/djpbarry/Giani/wiki/Loading-a-Parameter-File) to repeat the same analysis on a different data set.
 
 However, it is instead recommended that you explore the data using the GIANI Results Browser.
