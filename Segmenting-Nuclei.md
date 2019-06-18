@@ -8,6 +8,14 @@ Dividing lines between nuclei are constructed based solely on distance from seed
 
 ### Nuclear Membrane Marker
 
-The construction of dividing lines takes into consideration both the distance to the nearest seed points and the local intensity variations in the nuclear signal. In theory, the dividing lines constructed using this method should more closely align with sharp gradients between nuclei, if they exist. How much weighting is attributed to local intensity versus distance to seed points is tunable via the _Distance Weighting_ parameter - a larger value will result in segmentations that are more heavily based on distance to seed points alone. This method is implemented using [MorphoLibJ](https://github.com/ijpb/MorphoLibJ)'s [marker-controlled watershed](https://imagej.net/Marker-controlled_Watershed).
+The construction of dividing lines takes into consideration both the distance to the nearest seed points and the local intensity variations in the nuclear signal. In theory, the dividing lines constructed using this method should more closely align with sharp gradients between nuclei, if they exist. How much weighting is attributed to local intensity versus distance to seed points is tunable via the _Distance Weighting_ parameter - a larger value will result in segmentations that are more heavily based on distance to seed points alone. This method is implemented using [MorphoLibJ](https://github.com/ijpb/MorphoLibJ)'s [marker-controlled watershed](https://imagej.net/Marker-controlled_Watershed). Bear in mind that this approach is quite computationally intensive and can take some time to execute - be patient!
+
+### Preview Segmentation
+
+Clicking _Preview_ will calculate and display the resultant segmentation:
 
 ![Nuclear Segmentation Preview](images/GIANI_Segment_Nuclei_Preview.PNG)
+
+If you wish, you can render the resultant segmentation using FIJI's in-built 3D viewer:
+
+![Nuclear Segmentation 3D Preview](images/GIANI_Segment_Nuclei_Preview_3D.PNG)
