@@ -18,3 +18,9 @@ Clicking _Preview_ will display a results table containing all of the above meas
 ![GIANI Measurement Preview](images/GIANI_Measurement_Preview.PNG)
 
 At this point, you have specified enough parameters to run a complete analysis on all images in your input directory. Alternatively, clicking _Localise Spots_ makes available additional options to [localise spots in the channels selected above](https://github.com/djpbarry/Giani/wiki/Localising-Spots).
+
+***
+
+**Proceed to [Localising Spots](https://github.com/djpbarry/Giani/wiki/Localising-Spots)**
+
+**Go back to [Making Measurements](https://github.com/djpbarry/Giani/wiki/Making-Measurements)**
