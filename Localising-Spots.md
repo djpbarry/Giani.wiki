@@ -10,3 +10,8 @@ Clicking _Preview_ will show you what spots have been detected in the current ch
 
 ![GIANI Detect Spots Preview](images/GIANI_Detect_Spots_Preview.PNG)
 
+***
+
+**Proceed to [Running the Complete Analysis](https://github.com/djpbarry/Giani/wiki/Running-the-Complete-Analysis)**
+
+**Go back to [Specifying Channels to Measure](https://github.com/djpbarry/Giani/wiki/Specifying-Channels-to-Measure)**
