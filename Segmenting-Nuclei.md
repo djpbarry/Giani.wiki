@@ -19,3 +19,9 @@ Clicking _Preview_ will calculate and display the resultant segmentation:
 If you wish, you can render the resultant segmentation using FIJI's in-built [3D viewer](https://imagej.net/3D_Viewer):
 
 ![Nuclear Segmentation 3D Preview](images/GIANI_Segment_Nuclei_Preview_3D.PNG)
+
+***
+
+**Proceed to [Segmenting Cells](https://github.com/djpbarry/Giani/wiki/Segmenting-Cells)**
+
+**Go back to [Filtering Prior to Nuclear Segmentation](https://github.com/djpbarry/Giani/wiki/Filtering-Prior-to-Nuclear-Segmentation)**
