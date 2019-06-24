@@ -12,4 +12,4 @@ If the text denoting your input directory is highlighted in red, this indicates 
 
 **Proceed to [Selecting a Preview Data Set](https://github.com/djpbarry/Giani/wiki/Selecting-a-Preview-Data-Set)**
 
-**Go back to [Selecting the Input Files](https://github.com/djpbarry/Giani/wiki/Selecting-the-Input-Files)**
+**Go back to [Getting Started](https://github.com/djpbarry/Giani/wiki/Getting-Started)**
