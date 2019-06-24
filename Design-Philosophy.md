@@ -2,6 +2,8 @@ GIANI has been designed to batch analyse 3D datasets with minimal user interacti
 
 ![](images/GIANIPhilosophy.PNG)
 
+***
+
 **Proceed to [Getting Started](https://github.com/djpbarry/Giani/wiki/Getting-Started)**
 
-**Go back to [Design Philosophy](https://github.com/djpbarry/Giani/wiki/Design-Philosophy)**
+**Go back to [Supported File Formats](https://github.com/djpbarry/Giani/wiki/Supported-File-Formats)**
