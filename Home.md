@@ -7,3 +7,5 @@ Giani is a FIJI plugin for the routine analysis of 3D cell biology image data. I
 * [Segment cells](https://github.com/djpbarry/Giani/wiki/Segmenting-Cells)
 * [Measure nuclear and cell morphology, together with fluorescence intensities within these regions.](https://github.com/djpbarry/Giani/wiki/Making-Measurements)
 * [Explore results using a results browser based on the 3D RoiManager](https://github.com/djpbarry/Giani/wiki/GIANI-Results-Browser)
+
+**Proceed to [Installation](https://github.com/djpbarry/Giani/wiki/Installation)**
