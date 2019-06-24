@@ -9,4 +9,5 @@ Updating FIJI in this manner will ensure that you always have the latest availab
 directory.
 
 **Proceed to [Supported File Formats](https://github.com/djpbarry/Giani/wiki/Supported-File-Formats)**
+
 **Go back to [Overview](https://github.com/djpbarry/Giani/wiki)**
