@@ -25,3 +25,9 @@ Regardless of which approach you have opted for, you can preview the result by c
 ![GIANI Detect Nuclei Centres Preview](images/GIANI_Detect_Nuclei_Centres_Preview.PNG)
 
 When satisfied with the detection, click _Next_ to proceed to filtering for full nuclear segmentation.
+
+***
+
+**Proceed to [Filtering Prior to Nuclear Segmentation](https://github.com/djpbarry/Giani/wiki/Filtering-Prior-to-Nuclear-Segmentation)**
+
+**Go back to [Detecting Nuclei](https://github.com/djpbarry/Giani/wiki/Detecting-Nuclei)**
