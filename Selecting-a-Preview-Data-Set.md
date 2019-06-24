@@ -13,3 +13,9 @@ If you wish, you can at this point preview specific channels within the selected
 ![GIANI Select Input Preview Channel](images/GIANI_Select_Input_Preview_Channel.PNG)
 
 When you are happy with the preview data set you have selected, you can click next to proceed with the specification of analysis parameters.
+
+***
+
+**Proceed to [Loading a Parameter File](https://github.com/djpbarry/Giani/wiki/Loading-a-Parameter-File)**
+
+**Go back to [Selecting the Input Files](https://github.com/djpbarry/Giani/wiki/Selecting-the-Input-Files)**
