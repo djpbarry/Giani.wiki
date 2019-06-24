@@ -2,6 +2,8 @@ To run GIANI, ensure you have selected the [relevant update sites](https://githu
 
 ![GIANI on FIJI's Plugins menu](images/GIANI_Plugins_Menu.png)
 
+***
+
 **Proceed to [Selecting the Input Files](https://github.com/djpbarry/Giani/wiki/Selecting-the-Input-Files)**
 
-**Go back to [Getting Started](https://github.com/djpbarry/Giani/wiki/Getting-Started)**
+**Go back to [Design Philosophy](https://github.com/djpbarry/Giani/wiki/Design-Philosophy)**
