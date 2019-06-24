@@ -5,3 +5,9 @@ Prior to completing the full segmentation of nuclei, it's a good idea to smooth 
 While it would be typical here to use the same channel that was used in the previous step to identify the centres of the nuclei (e.g. DAPI), this is not strictly necessary. There may be situations in which there are two nuclear or DNA markers present, one of which is more suitable for locating nuclear centres and the other more so for delineating nuclear boundaries.
 
 When you are happy with the level of filtering applied, click next to proceed to the next step, nuclear segmentation.
+
+***
+
+**Proceed to [Segmenting Nuclei](https://github.com/djpbarry/Giani/wiki/Segmenting-Nuclei)**
+
+**Go back to [Estimating the centres of nuclei](https://github.com/djpbarry/Giani/wiki/Estimating-the-centres-of-nuclei)**
