@@ -7,3 +7,9 @@ You've reached the end of the wizard! You can now click _Run_ to have GIANI anal
 * A properties.xml, containing all the parameters that were used for the analysis. This can be viewed in any text editor (I recommend the excellent [Notepad++](https://notepad-plus-plus.org/)), or alternatively, can be [loaded directly into GIANI](https://github.com/djpbarry/Giani/wiki/Loading-a-Parameter-File) to repeat the same analysis on a different data set.
 
 However, it is instead recommended that you explore the data using the GIANI Results Browser.
+
+***
+
+**Proceed to [GIANI Results Browser](https://github.com/djpbarry/Giani/wiki/GIANI-Results-Browser)**
+
+**Go back to [Localising Spots](https://github.com/djpbarry/Giani/wiki/Localising-Spots)**
