@@ -2,3 +2,9 @@ The approach to cell segmentation is very similar to that used for segmenting nu
 
 1. [Smooth image data to facilitate segmentation](https://github.com/djpbarry/Giani/wiki/Filtering-Prior-to-Cell-Segmentation)
 2. [Segment cells using previously segmented nuclei as seeds](https://github.com/djpbarry/Giani/wiki/Complete-Segmentation-of-Cells)
+
+***
+
+**Proceed to [Filtering Prior to Cell Segmentation](https://github.com/djpbarry/Giani/wiki/Filtering-Prior-to-Cell-Segmentation)**
+
+**Go back to [Segmenting Nuclei](https://github.com/djpbarry/Giani/wiki/Segmenting-Nuclei)**
