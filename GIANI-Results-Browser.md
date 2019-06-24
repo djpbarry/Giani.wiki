@@ -7,3 +7,7 @@ The GIANI Results Browser is a convenient way to explore the results of an analy
 Selecting one of the objects in the list and clicking _Load Dataset_ will open the original image data, along with the 3D Roi Manager. Clicking on one of the objects in the 3D Roi Manager list will overlay the segmentation on the original image data and highlight the corresponding results in the the measurement data. It is also possible to click on measurements in the measurement data to see the corresponding object in the original image.
 
 ![GIANI Results Browser Post Directory Selection](images/GIANI_Results_Browser_Final.PNG)
+
+***
+
+**Go back to [Running the Complete Analysis](https://github.com/djpbarry/Giani/wiki/Running-the-Complete-Analysis)**
