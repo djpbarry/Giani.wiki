@@ -1,4 +1,4 @@
-![GIANI Icon](images/Icon.png)
+![GIANI Icon](images/GianiIcon.png)
 
 Giani is a FIJI plugin for the routine analysis of 3D cell biology image data. Implemented specifically with batch-processing in mind, GIANI is designed to:
 * [Read data sets in any format recognised by BioFormats](https://github.com/djpbarry/Giani/wiki/Supported-File-Formats)
