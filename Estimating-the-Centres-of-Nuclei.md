@@ -4,14 +4,14 @@ This is probably the most complicated panel presented by GIANI, but it's not qui
 
 ## Simple Nuclear Blob Detector
 
-This actually uses [TrackMate](https://imagej.net/TrackMate)'s blob detector. It is recommended that you try this option first, as it's fast and pretty universally applicable. It only requires the specification of two parameters:
+This actually uses [TrackMate](https://imagej.net/TrackMate)'s blob detector, which is based on [Laplacian-of-Gaussian](https://en.wikipedia.org/wiki/Blob_detection#The_Laplacian_of_Gaussian) detection. It is recommended that you try this option first, as it's fast and pretty universally applicable. It only requires the specification of two parameters:
 
 * **Nuclear Radius for Simple Detection:** this is the approximate radius of the nuclei in microns.
 * **Threshold for Simple Nuclear Detection:** effectively a noise threshold - blobs detected with a strength below this tolerance value will be removed. Increasing this value will result in fewer blobs detected. An appropriate value for this threshold depends somewhat on the intensity range in the input image, although they are not directly related. 
 
 ## Advanced Nuclear Blob Detector
 
-If the simple detector fails (because, perhaps, your nuclei are different sizes), try this approach. The Advanced Detector uses the [Hessian-based](https://github.com/imagescience/ImageScience/blob/master/src/main/java/imagescience/feature/Hessian.java) in [ImageScience](https://github.com/imagescience) to implement a blob detector similar to that employed by [MINS](https://doi.org/10.1016/j.stemcr.2014.01.010).
+If the simple detector fails (because, perhaps, your nuclei are different sizes), try this approach. The Advanced Detector uses a [Determinant-of-Hessian](https://en.wikipedia.org/wiki/Blob_detection#The_determinant_of_the_Hessian) approach to blob detection, based on the calculation of [Hessian eigenimages](https://github.com/imagescience/ImageScience/blob/master/src/main/java/imagescience/feature/Hessian.java) implemented by [ImageScience](https://github.com/imagescience) - this is similar to the detection employed by [MINS](https://doi.org/10.1016/j.stemcr.2014.01.010).
 
 The parameters are self-explanatory - specify approximate minimum and maximum sizes for the nuclei to be detected. The scale step determines what sizes in between the minimum and maximum will be searched for. For example, if you specify a minimum size of 5 microns and a maximum size of 8 microns, with a step size of 1 micron, the detector will search for blobs 5, 6, 7 or 8 microns in size. It's recommended that you do not specify a large number of nuclear sizes to search for, as the advanced detector is computationally intensive.
 
