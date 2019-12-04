@@ -13,7 +13,12 @@ This actually uses [TrackMate](https://imagej.net/TrackMate)'s blob detector, wh
 
 If the simple detector fails (because, perhaps, your nuclei are different sizes), try this approach. The Advanced Detector uses a [Determinant-of-Hessian](https://en.wikipedia.org/wiki/Blob_detection#The_determinant_of_the_Hessian) approach to blob detection, based on the calculation of [Hessian eigenimages](https://github.com/imagescience/ImageScience/blob/master/src/main/java/imagescience/feature/Hessian.java) implemented by [ImageScience](https://github.com/imagescience) - this is similar to the detection employed by [MINS](https://doi.org/10.1016/j.stemcr.2014.01.010).
 
-The parameters are self-explanatory - specify approximate minimum and maximum sizes for the nuclei to be detected. The scale step determines what sizes in between the minimum and maximum will be searched for. For example, if you specify a minimum size of 5 microns and a maximum size of 8 microns, with a step size of 1 micron, the detector will search for blobs 5, 6, 7 or 8 microns in size. It's recommended that you do not specify a large number of nuclear sizes to search for, as the advanced detector is computationally intensive.
+The parameters are self-explanatory:
+
+* **Min Radius for Advanced Nuclear Detection:** this is the approximate minimum radius of nuclei in microns.
+* **Max Radius for Advanced Nuclear Detection:** this is the approximate maximum radius of nuclei in microns.
+* **Scale Step for Advanced Nuclear Detection:** determines what sizes in between the minimum and maximum will be searched for. For example, if you specify a minimum size of 5 microns and a maximum size of 8 microns, with a step size of 1 micron, the detector will search for blobs 5, 6, 7 or 8 microns in size. It's recommended that you do not specify a large number of nuclear sizes to search for, as the advanced detector is computationally intensive.
+* **Threshold for Advanced Nuclear Detection:** similar to the threshold for the simple detector, this effectively a noise threshold.
 
 ## Preview The Detector
 
