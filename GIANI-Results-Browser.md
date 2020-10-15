@@ -10,6 +10,6 @@ Selecting one of the objects in the list and clicking _Load Dataset_ will open t
 
 ***
 
-**Proceed to [Test Data](https://github.com/djpbarry/Giani/wiki/GIANI-Results-Browser)**
+**Proceed to [Test Data](https://github.com/djpbarry/Giani/wiki/Test-Data)**
 
 **Go back to [Running the Complete Analysis](https://github.com/djpbarry/Giani/wiki/Running-the-Complete-Analysis)**
