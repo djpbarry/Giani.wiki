@@ -1,4 +1,4 @@
-![Filtering for nuclear segmentation](images/GIANI_Filter_Nuclei.PNG)
+![Background subtraction for nuclear segmentation](images/GIANI_Background_Subtraction_Nuclei.PNG)
 
 If your images contain a highly uneven background, it may be necessary to perform some background substraction to aid nuclear segmentation. This may be achieved here using a [Top Hat filter](https://imagej.net/MorphoLibJ.html#Top-hats). The filter radius should be roughly equivalent to the largest object in the image you wish to detect (in other words, approximately the largest radius you expect a nucleus would have). The output of this operation will be used in the next step, the aim of which is compete segmentation of the nuclei.
 
