@@ -14,6 +14,7 @@
 
 * [Estimating the Centres of Nuclei](https://github.com/djpbarry/Giani/wiki/Estimating-the-centres-of-nuclei)
 * [Filtering Prior to Nuclear Segmentation](https://github.com/djpbarry/Giani/wiki/Filtering-Prior-to-Nuclear-Segmentation)
+* [Background Subtraction Prior to Nuclear Segmentation](https://github.com/djpbarry/Giani/wiki/Background-Subrtraction-Prior-to-Nuclear-Segmentation)
 * [Segmenting Nuclei](https://github.com/djpbarry/Giani/wiki/Segmenting-Nuclei)
 
 4. [Segmenting Cells](https://github.com/djpbarry/Giani/wiki/Segmenting-Cells)
