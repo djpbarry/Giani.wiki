@@ -24,4 +24,4 @@ If you wish, you can render the resultant segmentation using FIJI's in-built [3D
 
 **Proceed to [Segmenting Cells](https://github.com/djpbarry/Giani/wiki/Segmenting-Cells)**
 
-**Go back to [Filtering Prior to Nuclear Segmentation](https://github.com/djpbarry/Giani/wiki/Filtering-Prior-to-Nuclear-Segmentation)**
+**Go back to [Background Subtraction Prior to Nuclear Segmentation](https://github.com/djpbarry/Giani/wiki/Background-Subrtraction-Prior-to-Nuclear-Segmentation)**
