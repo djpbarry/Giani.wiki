@@ -54,3 +54,7 @@ The first column specifies the job number for the Slurm scheduler. The second co
 
 ### Path to GIANI properties file
 The location of the XML file containing GIANI properties that are to be used for the analysis.
+
+***
+
+**Go back to [Test Data](https://github.com/djpbarry/Giani/wiki/Test-Data)**
