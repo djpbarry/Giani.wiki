@@ -22,4 +22,21 @@ An example shell script to submit to a Slurm scheduler for running GIANI on mult
 
 The parameters to pass are as follows:
 
-Path to GIANI jar file: The location on your filesystem of the giani-#.#.#.jar file
+**Path to GIANI jar file:** The full path to the location on your filesystem of the giani-#.#.#.jar file
+
+**Path to GIANI job list:** The full path to a text file containing a list of all the images you wish to analyse with GIANI. The format of this file is very simple and should contain the following:
+
+0, <Path to Image 1>, 0
+1, <Path to Image 2>, 0
+2, <Path to Image 3>, 0
+3, <Path to Image 4>, 0
+4, <Path to Image 5>, 0
+5, <Path to Image 6>, 0
+6, <Path to Image 7>, 0
+7, <Path to Image 8>, 0
+8, <Path to Image 9>, 0
+9, <Path to Image 10>, 0
+
+The first column specifies the job number for the Slurm scheduler. The second column lists the images to be analysed. The final column specifies the series within the specified file that is to be analysed.
+
+**Path to GIANI properties file:** The location of the XML file containing GIANI properties that are to be used for the analysis.
