@@ -1,5 +1,7 @@
 This is a brief guide to running GIANI on a high performance computing cluster using [Slurm](https://slurm.schedmd.com/overview.html).
 
+### Example Bash Script
+
 An example shell script to submit to a Slurm scheduler for running GIANI on multiple images might looks something like this:
 
 `#!/bin/bash`
@@ -22,9 +24,11 @@ An example shell script to submit to a Slurm scheduler for running GIANI on mult
 
 The parameters to pass are as follows:
 
-**Path to GIANI jar file:** The full path to the location on your filesystem of the giani-#.#.#.jar file
+### Path to GIANI jar file
+The full path to the location on your filesystem of the giani-#.#.#.jar file
 
-**Path to GIANI job list:** The full path to a text file containing a list of all the images you wish to analyse with GIANI. The format of this file is very simple and should contain the following:
+### Path to GIANI job list:
+The full path to a text file containing a list of all the images you wish to analyse with GIANI. The format of this file is very simple and should contain the following:
 
 0, <Path to Image 1>, 0
 1, <Path to Image 2>, 0
@@ -39,4 +43,5 @@ The parameters to pass are as follows:
 
 The first column specifies the job number for the Slurm scheduler. The second column lists the images to be analysed. The final column specifies the series within the specified file that is to be analysed.
 
-**Path to GIANI properties file:** The location of the XML file containing GIANI properties that are to be used for the analysis.
+### Path to GIANI properties file
+The location of the XML file containing GIANI properties that are to be used for the analysis.
