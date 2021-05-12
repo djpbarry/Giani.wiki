@@ -1,6 +1,6 @@
 This is a brief guide to running GIANI on a high performance computing cluster using [Slurm](https://slurm.schedmd.com/overview.html).
 
-### Example Bash Script
+## Example Bash Script
 
 An example shell script to submit to a Slurm scheduler for running GIANI on multiple images might looks something like this:
 
