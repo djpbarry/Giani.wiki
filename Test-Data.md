@@ -3,3 +3,5 @@ If you wish to try GIANI for yourself, you can [download some test data here](ht
 ***
 
 **Go back to [GIANI Results Browser](https://github.com/djpbarry/Giani/wiki/GIANI-Results-Browser)**
+
+**Go back to [Running GIANI on a HPC Cluster](https://github.com/djpbarry/Giani/wiki/Running-GIANI-on-a-HPC-Cluster)**
