@@ -2,4 +2,4 @@ If you wish to try GIANI for yourself, you can [download some test data here](ht
 
 ***
 
-**Go back to [Editing GIANI Results Browser](https://github.com/djpbarry/Giani/wiki/GIANI-Results-Browser)**
+**Go back to [GIANI Results Browser](https://github.com/djpbarry/Giani/wiki/GIANI-Results-Browser)**
