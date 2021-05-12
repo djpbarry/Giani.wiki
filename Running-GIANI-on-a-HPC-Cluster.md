@@ -18,4 +18,8 @@ An example shell script to submit to a Slurm scheduler for running GIANI on mult
 `ml Java/1.8`
 
 
-`srun java -Xmx64G -jar <Path to GIANI jar file> <Path to GIANI job list> <Path to GIANI properties file> $SLURM_ARRAY_TASK_ID`
+`srun java -jar <Path to GIANI jar file> <Path to GIANI job list> <Path to GIANI properties file> $SLURM_ARRAY_TASK_ID`
+
+The parameters to pass are as follows:
+
+Path to GIANI jar file: The location on your filesystem of the giani-#.#.#.jar file
