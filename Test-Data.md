@@ -1,4 +1,4 @@
-If you wish to try GIANI for yourself, you can [download some test data here](https://www.dropbox.com/s/kbrz8u2xecswvl9/GIANI_Test_Data.zip), which includes a raw data file, together with outputs produced by GIANI.
+If you wish to try GIANI for yourself, you can [download some test data here](https://github.com/djpbarry/Giani/blob/master/assets/Test_Data.zip), which includes a raw data file, together with outputs produced by GIANI.
 
 ***
 
