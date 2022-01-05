@@ -34,3 +34,5 @@
 8. [Test Data](https://github.com/djpbarry/Giani/wiki/Test-Data)
 
 9. [Running GIANI on a HPC Cluster](https://github.com/djpbarry/Giani/wiki/Running-GIANI-on-a-HPC-Cluster)
+
+10. [Extending GIANI](https://github.com/djpbarry/Giani/wiki/Extending-GIANI)
