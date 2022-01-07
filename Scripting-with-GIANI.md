@@ -1,3 +1,10 @@
+If you wish to circumvent the use of GIANI's graphical interface, you can set properties and run GIANI using the ImageJ Macro language. Below is a simple example of a script, illustrating...
+* How to get the full list of GIANI properties that can be manipulated using `Ext.getPropertyList()`
+* How to load an existing properties file using `Ext.loadPropertiesFile()`
+* How to change the value of different properties using `Ext.setProperty()`
+* How to run GIANI using `Ext.run()`
+
+
 ```
 inputDir = getDirectory("Select input");
 outputDir = getDirectory("Select output");
@@ -32,3 +39,10 @@ Ext.setProperty(props[31], "Li");
 //Run GIANI
 Ext.run();
 ```
+
+
+***
+
+**Go back to [Running GIANI on a HPC Cluster](https://github.com/djpbarry/Giani/wiki/Running-GIANI-on-a-HPC-Cluster)**
+
+**Proceed to [Extending GIANI](https://github.com/djpbarry/Giani/wiki/Extending-GIANI)**
