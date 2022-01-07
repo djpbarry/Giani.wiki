@@ -35,4 +35,6 @@
 
 9. [Running GIANI on a HPC Cluster](https://github.com/djpbarry/Giani/wiki/Running-GIANI-on-a-HPC-Cluster)
 
-10. [Extending GIANI](https://github.com/djpbarry/Giani/wiki/Extending-GIANI)
+10. [Scripting with GIANI](https://github.com/djpbarry/Giani/wiki/Scripting-with-GIANI)
+
+11. [Extending GIANI](https://github.com/djpbarry/Giani/wiki/Extending-GIANI)
