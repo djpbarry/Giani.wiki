@@ -59,4 +59,4 @@ The location of the XML file containing GIANI properties that are to be used for
 
 **Go back to [Test Data](https://github.com/djpbarry/Giani/wiki/Test-Data)**
 
-**Proceed to [Extending GIANI](https://github.com/djpbarry/Giani/wiki/Extending-GIANI)**
+**Proceed to [Scripting with GIANI](https://github.com/djpbarry/Giani/wiki/Scripting-with-GIANI)**
