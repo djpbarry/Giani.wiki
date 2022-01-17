@@ -14,7 +14,7 @@ When the _ImageJ Updater_ opens, click _Manage update sites_
 
 ### Step 3 - Select the relevant update sites
 
-When the _Manage update sites_ window opens, make sure that each of the following list of update sites has a tick next to it:
+When the _Manage update sites_ window opens, make sure that each of the following update sites has a tick next to it:
 * CALM
 * 3D ImageJ Suite
 * Bio-Formats
