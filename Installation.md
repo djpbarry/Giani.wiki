@@ -6,7 +6,6 @@ The easiest way to get the latest version of GIANI is from within FIJI. Run the 
 * ImageScience
 
 Updating FIJI in this manner will ensure that you always have the latest available version of GIANI.
-directory.
 
 ***
 
