@@ -4,13 +4,13 @@ The easiest way to get the latest version of GIANI is from within FIJI. The foll
 
 From FIJI's _Help_ menu, click _Update..._
 
-![](images/FIJI_Update.PNG)
+![](images/FIJI_Update.png)
 
 ### Step 2 - Open the Manage Update Sites dialog
 
 When the _ImageJ Updater_ opens, click _Manage update sites_
 
-![](images/FIJI_Update_Dialog.PNG)
+![](images/FIJI_Update_Dialog.png)
 
 ### Step 3 - Select the relevant update sites
 
@@ -21,7 +21,7 @@ When the _Manage update sites_ window opens, make sure that each of the followin
 * IJPB-plugins
 * ImageScience
 
-![](images/Add_Sites.PNG)
+![](images/Add_Sites.png)
 
 When all the sites have been ticked, click _Close_.
 
@@ -29,13 +29,13 @@ When all the sites have been ticked, click _Close_.
 
 You'll now return to the ImageJ Updater window, which will be populated with a list of files that FIJI needs to download. Click _Apply changes_ to begin the download process.
 
-![](images/Apply_Changes.PNG)
+![](images/Apply_Changes.png)
 
 ### Step 5 - Restart FIJI
 
 If all has gone well, you will be prompted to restart FIJI to complete the installation process.
 
-![](images/Restart.PNG)
+![](images/Restart.png)
 
 
 
