@@ -1,4 +1,4 @@
-Extending the functionality of GIANI and/or modifying the underlying pipeline is relatively straightforward for Java developers. Below is a simple example illustrating how GIANI might be modified to integrate [StarDist](https://github.com/stardist/stardist-imagej/) for nuclear segmentation.
+Extending the functionality of GIANI and/or modifying the underlying pipeline is relatively straightforward for Java developers. Below is a simple example illustrating how GIANI might be modified to integrate an alternative algorithm for nuclear segmentation.
 
 ### Project Setup
 
@@ -23,11 +23,11 @@ The easiest way to incoporate GIANI into your Java project is to use [Maven](htt
 The GIANI package is hosted on GitHub Packages, which presents one minor complication: in order for the above to work, a GitHub account is needed, along with the necessary authentication - [read the GitHub Docs for more information](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry#authenticating-to-github-packages).
 
 Once your Java project is correctly configured, the necessary code can be written. This is a three step process:
-1. Write the code defining the process for performing nuclear segmentation with StarDist
+1. Write the code defining the process for performing nuclear segmentation
 2. Write the code to build the necessary pipeline incorporating this process
 3. Run the pipeline!
 
-### Defining the StarDist Process
+### Defining the New Nuclear Segmentation Process
 
 In order to be integratable into a GIANI pipeline, a process must be written as an extension of the [MultiThreadedProcess](https://github.com/djpbarry/IAClassLibrary/blob/master/src/main/java/net/calm/iaclasslibrary/Process/MultiThreadedProcess.java) class. Below is a template outlining what this code should look like:
 
@@ -37,9 +37,9 @@ import net.calm.iaclasslibrary.Process.MultiThreadedProcess;
 
 import java.util.Properties;
 
-public class StarDistSegmentationProcess extends MultiThreadedProcess {
+public class NewNuclearSegmentationProcess extends MultiThreadedProcess {
 
-    public StarDistSegmentationProcess(MultiThreadedProcess[] inputs) {
+    public NewNuclearSegmentationProcess(MultiThreadedProcess[] inputs) {
         super(inputs);
     }
 
@@ -50,11 +50,11 @@ public class StarDistSegmentationProcess extends MultiThreadedProcess {
     }
 
     public void run() {
-        //Add code to generate segmentation with StarDist
+        //Add code to generate nuclear segmentation
     }
 
-    public StarDistSegmentationProcess duplicate() {
-        StarDistSegmentationProcess newProcess = new StarDistSegmentationProcess(this.inputs);
+    public NewNuclearSegmentationProcess duplicate() {
+        NewNuclearSegmentationProcess newProcess = new NewNuclearSegmentationProcess(this.inputs);
         this.updateOutputDests(newProcess);
         return newProcess;
     }
@@ -75,8 +75,8 @@ import java.util.Properties;
 
 public class ExtendedPipelineBuilder extends PipelineBuilder {
 
-    public static StarDistSegmentationProcess getStarDistCellSeg(Properties props, MultiThreadedProcess[] inputs) {
-        StarDistSegmentationProcess process = new StarDistSegmentationProcess(inputs);
+    public static NewNuclearSegmentationProcess getNewNuclearSegmentationProcess(Properties props, MultiThreadedProcess[] inputs) {
+        NewNuclearSegmentationProcess process = new NewNuclearSegmentationProcess(inputs);
         process.setup(new BioFormatsImg(), props, new String[]{});
         return process;
     }
@@ -87,7 +87,7 @@ public class ExtendedPipelineBuilder extends PipelineBuilder {
         pipeline.addProcess(PipelineBuilder.getDefaultNucFilteringProcess(props));
         pipeline.addProcess(PipelineBuilder.getDefaultNucTopHatFilteringProcess(props, new MultiThreadedProcess[]{
                 pipeline.getProcess(0)}));
-        pipeline.addProcess(ExtendedPipelineBuilder.getStarDistCellSeg(props,
+        pipeline.addProcess(ExtendedPipelineBuilder.getNewNuclearSegmentationProcess(props,
                 new MultiThreadedProcess[]{pipeline.getProcess(1)}));
         pipeline.addProcess(PipelineBuilder.getDefaultCellFilteringProcess(props));
         pipeline.addProcess(PipelineBuilder.getDefaultCellSegmenter(props,
