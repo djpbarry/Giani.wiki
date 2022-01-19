@@ -6,8 +6,8 @@ This is probably the most complicated panel presented by GIANI, but it's not qui
 
 This actually uses [TrackMate](https://imagej.net/TrackMate)'s blob detector, which is based on [Laplacian-of-Gaussian](https://en.wikipedia.org/wiki/Blob_detection#The_Laplacian_of_Gaussian) detection. It is recommended that you try this option first, as it's fast and pretty universally applicable. It only requires the specification of two parameters:
 
-* **Nuclear Radius for Simple Detection:** this is the approximate radius of the nuclei in microns.
-* **Threshold for Simple Nuclear Detection:** effectively a noise threshold - blobs detected with a strength below this tolerance value will be removed. Increasing this value will result in fewer blobs detected. An appropriate value for this threshold depends somewhat on the intensity range in the input image, although they are not directly related. 
+* **Nuclear Radius for Simple Centroid Detection:** this is the approximate radius of the nuclei in microns.
+* **Quality of Simple Nuclear Centroid Detections:** effectively a noise threshold - blobs detected with a strength below this tolerance value will be removed. Increasing this value will result in fewer blobs detected. An appropriate value for this threshold depends somewhat on the intensity range in the input image, although they are not directly related. 
 
 ## Advanced Nuclear Blob Detector
 
@@ -15,10 +15,10 @@ If the simple detector fails (because, perhaps, your nuclei are different sizes)
 
 The parameters are self-explanatory:
 
-* **Min Radius for Advanced Nuclear Detection:** this is the approximate minimum radius of nuclei in microns.
-* **Max Radius for Advanced Nuclear Detection:** this is the approximate maximum radius of nuclei in microns.
-* **Scale Step for Advanced Nuclear Detection:** determines what sizes in between the minimum and maximum will be searched for. For example, if you specify a minimum size of 5 microns and a maximum size of 8 microns, with a step size of 1 micron, the detector will search for blobs 5, 6, 7 or 8 microns in size. It's recommended that you do not specify a large number of nuclear sizes to search for, as the advanced detector is computationally intensive.
-* **Threshold for Advanced Nuclear Detection:** similar to the threshold for the simple detector, this effectively a noise threshold.
+* **Minimum Nuclear Radius for Advanced Centroid Detection:** this is the approximate minimum radius of nuclei in microns.
+* **Maximum Nuclear Radius for Advanced Centroid Detection:** this is the approximate maximum radius of nuclei in microns.
+* **Radius Step Size for Advanced Nuclear Centroid Detection:** determines what sizes in between the minimum and maximum will be searched for. For example, if you specify a minimum size of 5 microns and a maximum size of 8 microns, with a step size of 1 micron, the detector will search for blobs 5, 6, 7 or 8 microns in size. It's recommended that you do not specify a large number of nuclear sizes to search for, as the advanced detector is computationally intensive.
+* **Quality of Advanced Nuclear Centroid Detections:** similar to the threshold for the simple detector, this effectively a noise threshold.
 
 ## Preview The Detector
 
