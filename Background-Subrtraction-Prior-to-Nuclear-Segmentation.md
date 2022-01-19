@@ -8,6 +8,6 @@ When you are happy with the level of background subtraction applied, click next 
 
 ***
 
-**Proceed to [Filtering Prior to Nuclear Segmentation](https://github.com/djpbarry/Giani/wiki/Filtering-Prior-to-Nuclear-Segmentation)**
+**Proceed to [Segmenting Nuclei](https://github.com/djpbarry/Giani/wiki/Segmenting-Nuclei)**
 
-**Go back to [Segmenting Nuclei](https://github.com/djpbarry/Giani/wiki/Segmenting-Nuclei)**
+**Go back to [Filtering Prior to Nuclear Segmentation](https://github.com/djpbarry/Giani/wiki/Filtering-Prior-to-Nuclear-Segmentation)**
