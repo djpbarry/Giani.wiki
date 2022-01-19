@@ -6,10 +6,6 @@ Clicking _Preview_ will calculate and display the resultant segmentation:
 
 ![Cell Segmentation Preview](images/GIANI_Segment_Cells_Preview.PNG)
 
-If you wish, you can render the resultant segmentation using FIJI's in-built [3D viewer](https://imagej.net/3D_Viewer):
-
-![Cell Segmentation 3D Preview](images/GIANI_Segment_Cells_Preview_3D.PNG)
-
 ***
 
 **Proceed to [Making Measurements](https://github.com/djpbarry/Giani/wiki/Making-Measurements)**
