@@ -1,4 +1,4 @@
-Extending the functionality of GIANI and/or modifying the underlying pipeline is relatively straightforward for Java developers. Below is a simple example illustrating how GIANI might be modified to integrate an alternative algorithm for nuclear segmentation.
+Extending the functionality of GIANI and/or modifying the underlying pipeline is relatively straightforward for Java developers. Below is a simple example illustrating how GIANI might be modified to integrate an alternative algorithm for nuclear segmentation. You can get more information on the API [here](https://djpbarry.github.io/Giani_Javadocs/).
 
 ### Project Setup
 
