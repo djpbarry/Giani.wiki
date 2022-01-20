@@ -1,6 +1,6 @@
 ![GIANI Measurement Panel Spot Localisation](images/GIANI_Measurement_Panel_Localise_Spots.PNG)
 
-If you selected _Localise Spots_ when [specifying channels to measure](https://github.com/djpbarry/Giani/wiki/Specifying-Channels-to-Measure), you will be presented with options dictating how those spots should be detected:
+If you selected _Localise Spots_ when [specifying channels to measure](https://github.com/djpbarry/Giani/wiki/Specifying-Channels-to-Measure), after clicking _Next_, you will be presented with options dictating how those spots should be detected:
 
 ![GIANI Detect Spots Panel](images/GIANI_Detect_Spots_Panel.PNG)
 
