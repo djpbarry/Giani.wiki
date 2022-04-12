@@ -7,7 +7,7 @@ This is probably the most complicated panel presented by GIANI, but it's not qui
 This actually uses [TrackMate](https://imagej.net/TrackMate)'s blob detector, which is based on [Laplacian-of-Gaussian](https://en.wikipedia.org/wiki/Blob_detection#The_Laplacian_of_Gaussian) detection. It is recommended that you try this option first, as it's fast and pretty universally applicable. It only requires the specification of two parameters:
 
 * **Nuclear Radius for Simple Centroid Detection:** this is the approximate radius of the nuclei in microns.
-* **Quality of Simple Nuclear Centroid Detections:** effectively a noise threshold - blobs detected with a strength below this tolerance value will be removed. Increasing this value will result in fewer blobs detected. An appropriate value for this threshold depends somewhat on the intensity range in the input image, although they are not directly related. 
+* **Quality of Simple Nuclear Centroid Detections:** effectively a noise threshold - blobs detected with a strength below this tolerance value will be removed. Increasing this value will result in fewer blobs detected. An appropriate value for this threshold depends somewhat on the intensity range in the input image, although they are not directly related. Begin with a value of between 0 and 1 (which will very likely result in artefacts being detected) and increase until only nuclei are detected.
 
 ## Advanced Nuclear Blob Detector
 
