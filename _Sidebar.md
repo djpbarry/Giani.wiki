@@ -3,6 +3,7 @@
 * [Installation](https://github.com/djpbarry/Giani/wiki/Installation)
 * [Supported File Formats](https://github.com/djpbarry/Giani/wiki/Supported-File-Formats)
 * [Design Philosophy](https://github.com/djpbarry/Giani/wiki/Design-Philosophy)
+* [Getting Help](https://github.com/djpbarry/Giani/wiki/Getting-Help)
 
 2. [Getting Started](https://github.com/djpbarry/Giani/wiki/Getting-Started)
 
