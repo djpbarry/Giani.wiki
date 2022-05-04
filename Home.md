@@ -16,7 +16,7 @@ Giani is a FIJI plugin for the routine analysis of 3D cell biology image data. I
 
 Please cite the following publication if you use GIANI in your work:
 
-David J. Barry, Claudia Gerri, Donald M. Bell, Rocco D’Antuono, Kathy K. Niakan. GIANI: open-source software for automated analysis of 3D microscopy images. bioRxiv 2020.10.15.340810; doi: https://doi.org/10.1101/2020.10.15.340810 
+David J. Barry, Claudia Gerri, Donald M. Bell, Rocco D’Antuono, Kathy K. Niakan. GIANI: open-source software for automated analysis of 3D microscopy images. _J Cell Sci_ 2022; jcs.259511. doi: https://doi.org/10.1242/jcs.259511 
 
 ***
 
