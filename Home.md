@@ -1,3 +1,5 @@
+[![Build](https://github.com/djpbarry/Giani/actions/workflows/maven.yml/badge.svg)](https://github.com/djpbarry/Giani/actions/workflows/maven.yml) ![Commit activity](https://img.shields.io/github/commit-activity/y/djpbarry/giani?style=plastic) ![GitHub](https://img.shields.io/github/license/djpbarry/giani?color=green&style=plastic)
+
 ![GIANI Icon](images/GianiIcon.png)
 
 ## Overview
