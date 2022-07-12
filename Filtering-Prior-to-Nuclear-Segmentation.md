@@ -8,6 +8,6 @@ When you are happy with the level of filtering applied, click next to proceed to
 
 ***
 
-**Proceed to [Background Subrtraction Prior to Nuclear Segmentation](https://github.com/djpbarry/Giani/wiki/Background-Subtraction-Prior-to-Nuclear-Segmentation)**
+**Proceed to [Background Subtraction Prior to Nuclear Segmentation](https://github.com/djpbarry/Giani/wiki/Background-Subtraction-Prior-to-Nuclear-Segmentation)**
 
 **Go back to [Estimating the centres of nuclei](https://github.com/djpbarry/Giani/wiki/Estimating-the-centres-of-nuclei)**
