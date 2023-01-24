@@ -34,7 +34,23 @@ The detected regions are outlined in red, with the centres of these regions circ
 
 ![GIANI Detect Nuclei Centres Preview](https://raw.githubusercontent.com/wiki/djpbarry/Giani/images/GIANI_Detect_Nuclei_Centres_Advanced_Preview.PNG)
 
-When satisfied with the detection, click _Next_ to proceed to filtering for full nuclear segmentation.
+# Ilastik (Beta)
+
+It is also possible to incorporate an ilastik pixel classification workflow. For this, you will need to install [ilastik](https://github.com/ilastik/ilastik) and [train a pixel classifier](https://www.ilastik.org/documentation/pixelclassification/pixelclassification) to detect the nuclei in your images. Please bear in mind that this is a new feature and is still not quite optimised!
+
+## Parameters
+
+* **Location of ilastik installation:** The path to your ilastik installation
+* **Location of ilastik project file:** The path to your ilastik project file (.ilp) that defines a trained pixel classifier workflow
+* **Select channel to use in ilastik output:** The ilastik pixel classifier will produce a multi-channel output image, with each channel corresponding to a particular class in the classifier. Select the channel that corresponds to the nuclear detections.
+* **Filter radius to smooth ilastik output:** It may be desirable to smooth the output from the pixel classifier - specify a filter radius here to do so. A radius of 0 corresponds to no smoothing.
+* **Probability threshold for ilastik output:** The pixel values in the ilastik output range between 0 and 1, indicating the probability that a pixel corresponds to a nucleus. Specify a minimum probabilty value here which must be met in order for a pixel to be considered part of a positive detection.
+
+## Preview Output
+
+The detected regions are outlined in red, with the centres of these regions circled in yellow - there should be one yellow circle per nucleus. It doesn't matter if the red outline does not encompass the entire nuclei - the full segmentation will be completed in a subsequent step.
+
+![GIANI Detect Nuclei Centres Preview](https://raw.githubusercontent.com/wiki/djpbarry/Giani/images/GIANI_Detect_Nuclei_Centres_ilastik_Preview.PNG)
 
 ***
 
