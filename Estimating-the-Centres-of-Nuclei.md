@@ -23,16 +23,16 @@ The detected nuclei are circled in yellow - the centres of the circles should co
 
 If the simple detector fails (because, perhaps, your nuclei are different sizes), try this approach. The Advanced Detector uses a [Determinant-of-Hessian](https://en.wikipedia.org/wiki/Blob_detection#The_determinant_of_the_Hessian) approach to blob detection, based on the calculation of [Hessian eigenimages](https://github.com/imagescience/ImageScience/blob/master/src/main/java/imagescience/feature/Hessian.java) implemented by [ImageScience](https://github.com/imagescience) - this is similar to the detection employed by [MINS](https://doi.org/10.1016/j.stemcr.2014.01.010). However, bear in mind that because this detector is heavily based on local image gradients, which require a reasonable-sized neighbourhood over which to calculate them, it may fail to detect small objects.
 
+## Parameters
+
+* **Minimum Nuclear Radius for Advanced Centroid Detection:** this is the approximate minimum radius of nuclei in microns.
+* **Quality of Advanced Nuclear Centroid Detections:** similar to the threshold for the simple detector, this is effectively a noise threshold. In theory, it can be set to zero, but in practice, a small non-zero value (0.001 - 0.01) is needed to remove spurious background detections.
+
 ## Preview Output
 
 The detected regions are outlined in red, with the centres of these regions circled in yellow - there should be one yellow circle per nucleus. It doesn't matter if the red outline does not encompass the entire nuclei - the full segmentation will be completed in a subsequent step. Try varying the Nuclear Radius parameter if too many or too few yellow circles are detected per nucleus.
 
 ![GIANI Detect Nuclei Centres Preview](https://raw.githubusercontent.com/wiki/djpbarry/Giani/images/GIANI_Detect_Nuclei_Centres_Advanced_Preview.PNG)
-
-## Parameters
-
-* **Minimum Nuclear Radius for Advanced Centroid Detection:** this is the approximate minimum radius of nuclei in microns.
-* **Quality of Advanced Nuclear Centroid Detections:** similar to the threshold for the simple detector, this is effectively a noise threshold. In theory, it can be set to zero, but in practice, a small non-zero value (0.001 - 0.01) is needed to remove spurious background detections.
 
 When satisfied with the detection, click _Next_ to proceed to filtering for full nuclear segmentation.
 
