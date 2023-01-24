@@ -1,6 +1,6 @@
 # Overview
 
-This step aims to identify the approximate centres of each of the nuclei. These will be used in a subsequent step to "seed" the complete segmentation of the nuclei, so it's critical that the correct number of nuclei is identified. There are four different methods available to perform this step. The output of each is slightly different, but the aim of each is the same - correctly identify the approximate location of each nucleus in the image. The exception is StarDist, which outputs a complete segmentation of the nuclei, rather than just the centres.
+This step aims to identify the approximate centres of each of the nuclei. These will be used in a subsequent step to "seed" the complete segmentation of the nuclei, so it's critical that the correct number of nuclei is identified. There are four different methods available in the _Detection Method_ dropdown menu to perform this step. The output of each is slightly different, but the aim of each is the same - correctly identify the approximate location of each nucleus in the image. The exception is StarDist, which outputs a complete segmentation of the nuclei, rather than just the centres.
 
 ![GIANI Detect Nuclei Centres Panel](https://raw.githubusercontent.com/wiki/djpbarry/Giani/images/GIANI_Detect_Nuclei_Centres_Panel.PNG)
 
@@ -51,6 +51,22 @@ It is also possible to incorporate an ilastik pixel classification workflow. For
 The detected regions are outlined in red, with the centres of these regions circled in yellow - there should be one yellow circle per nucleus. It doesn't matter if the red outline does not encompass the entire nuclei - the full segmentation will be completed in a subsequent step.
 
 ![GIANI Detect Nuclei Centres Preview](https://raw.githubusercontent.com/wiki/djpbarry/Giani/images/GIANI_Detect_Nuclei_Centres_ilastik_Preview.PNG)
+
+# StarDist (Beta)
+
+StarDist is a deep-learning based approach to detect star-convex objects in 3D images, which can be used to detect nuclei. Bear in mind that using this approach results in a complete nuclear segmentation - no further refinement in subsequent steps is possible. For more information on StarDist, [see the Github repo](https://github.com/stardist/stardist). Please bear in mind that this is a new feature and is still not quite optimised!
+
+## Parameters
+
+* **Location of StarDist Virtual Environment:** The path to your StarDist Python environment. See [here](https://github.com/stardist/stardist#installation) for information on installing StarDist.
+* **Location of StarDist Model:** The path to your trained StarDist model. This can be a model you have trained yourself or one of those distributed with StarDist, such as the example 3D_demo model.
+* All other parameters are specific to StarDist - [see the Github repo](https://github.com/stardist/stardist) for more information.
+
+## Preview Output
+
+Unlike the other methods above, StarDist produces a complete segmentation of the nuclei - no subsequent steps for nuclear segmentation will be required (the next three panels in the GIANI wizard will be disabled). Skip straight to [Segmenting Cells](https://github.com/djpbarry/Giani/wiki/Segmenting-Cells) for next steps.
+
+![GIANI Detect Nuclei Centres Preview](https://raw.githubusercontent.com/wiki/djpbarry/Giani/images/GIANI_Detect_Nuclei_Centres_StarDist_Preview.PNG)
 
 ***
 
