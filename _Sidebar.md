@@ -34,7 +34,7 @@
 
 8. [Test Data](https://github.com/djpbarry/Giani/wiki/Test-Data)
 
-9. [Running GIANI Headlessly](https://github.com/djpbarry/Giani/wiki/Running-GIANI-on-a-HPC-Cluster)
+9. [Running GIANI Headlessly](https://github.com/djpbarry/Giani/wiki/Running-GIANI-Headlessly)
 
 10. [Scripting with GIANI](https://github.com/djpbarry/Giani/wiki/Scripting-with-GIANI)
 
